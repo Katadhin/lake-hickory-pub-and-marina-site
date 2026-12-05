@@ -6,19 +6,19 @@
 
 :root {
   /* ---- COLOR TOKENS (sampled from the live site) ---- */
-  --bg:      #ffffff;   /* white page ground, like theirs */
-  --tint:    #eef7f8;   /* light teal wash for alternating sections/cards */
-  --surface: #ffffff;   /* cards */
+  --bg:      #f6efe1;   /* warm sand ground (from the original look) */
+  --tint:    #f1e8d6;   /* warm sand tint for alternating sections */
+  --surface: #fffdf8;   /* warm white cards */
   --ink:     #313e41;   /* dark slate text (their #394446 family) */
   --soft:    #5f6d70;   /* muted text */
-  --line:    #e2e8e9;   /* hairlines */
+  --line:    #e4dac6;   /* warm hairlines */
   --teal:    #4aaebb;   /* brand teal: bands, fills, borders */
   --teal-deep:#1f7f8d;  /* deeper teal: links, buttons, text on white (contrast) */
   --accent:  #1f7f8d;   /* alias: the readable teal */
   --mark:    #e58a4a;   /* sunset accent, from the logo, used sparingly */
 
   /* ---- TYPE TOKENS (their Google Fonts) ---- */
-  --display: 'Poppins', system-ui, sans-serif;
+  --display: 'Fraunces', Georgia, serif;
   --body:    'Open Sans', system-ui, -apple-system, sans-serif;
   --label:   'Montserrat', system-ui, sans-serif;
   --script:  'Playball', cursive;
@@ -123,7 +123,7 @@ section.tint { background: var(--tint); }
 .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; flex-wrap: wrap; }
 .nav-brand { text-decoration: none; }
 .nav-links { display: flex; gap: 22px; flex-wrap: wrap; align-items: center; }
-.nav-links a { font-family: var(--display); font-size: 15px; font-weight: 500; text-decoration: none; color: var(--teal-deep); }
+.nav-links a { font-family: var(--body); font-size: 15px; font-weight: 500; text-decoration: none; color: var(--teal-deep); }
 .nav-links a:hover { color: var(--mark); }
 .nav-links a.navbtn { background: var(--teal-deep); color: #fff; padding: 7px 14px; border-radius: 4px; font-size: 13px; font-family: var(--label); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
 .nav-links a.navbtn:hover { background: var(--mark); color: #fff; }
