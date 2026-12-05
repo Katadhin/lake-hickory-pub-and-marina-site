@@ -1,0 +1,16 @@
+{
+  "name": "prevailing-path-site-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable Prevailing Path starter site. Copy to <property>-site and reskin. Astro static.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "astro": "^4.16.0"
+  }
+}

@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog', (p) => p.data.status === 'published'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const fmt = (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+---
+<Base title="Journal — Lake Hickory Pub & Marina" description="Stories, specials, and what is happening at Lake Hickory Pub & Marina.">
+  <section id="blog-index">
+    <div class="wrap">
+      <p class="kicker">Journal</p>
+      <h1>Notes from the lake.</h1>
+      <p class="lede">Stories, specials, and what is happening at the pub and marina.</p>
+      {posts.length ? (
+        <ul class="postlist">
+          {posts.map((p) => (
+            <li class="postrow">
+              <a href={`/blog/${p.slug}`}>
+                <span class="pdate">{fmt(p.data.date)}</span>
+                <span class="ptitle">{p.data.title}{p.data.sample && <span class="sample-tag sm">Sample</span>}</span>
+                {p.data.summary && <span class="psum">{p.data.summary}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p>First posts coming soon.</p>
+      )}
+    </div>
+  </section>
+</Base>

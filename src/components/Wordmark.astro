@@ -1,0 +1,9 @@
+---
+// Text-set wordmark for Lake Hickory Pub & Marina. Swap for a real logo asset if the owner supplies one.
+const { name = "Lake Hickory Pub & Marina" } = Astro.props;
+---
+<span class="wordmark">{name}</span>
+<style>
+  .wordmark { display:block; font-family: var(--mono); font-size: clamp(.78rem, 2vw, .95rem);
+    letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+</style>

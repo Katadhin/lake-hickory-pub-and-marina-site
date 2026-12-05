@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+const occasions = ['Birthday parties','Anniversary celebrations','Engagement parties','Wedding receptions','Graduation parties','Corporate events','Team building','Family reunions','Retirement celebrations','Holiday parties','Bridal showers','Sunset cruises'];
+---
+<Base title="The Pub — Lake Hickory Pub & Marina" description="Waterfront dining and a dog-friendly patio at Lake Hickory Pub & Marina.">
+  <section id="pub-hero" class="tint photo-hero">
+    <div class="wrap">
+      <p class="script">The Pub</p>
+      <h1>Good food, great views, dogs welcome.</h1>
+      <p class="lede">Come off the lake, finish a walk, or meet friends for drinks. Waterfront dining in a relaxed, family-friendly spot where lake and life meet.</p>
+      <div class="actions"><a class="btn primary" href="/menu">View food &amp; drinks</a></div>
+    </div>
+  </section>
+  <section id="pub-events">
+    <div class="wrap">
+      <p class="kicker">Events &amp; private gatherings</p>
+      <h2>Host your people on the water.</h2>
+      <p>Create unforgettable memories with breathtaking waterfront views, great food, and a welcoming crew. We host gatherings of all kinds:</p>
+      <div class="grid">
+        {occasions.map((o) => (<div class="card"><h3>{o}</h3></div>))}
+      </div>
+      <div class="actions"><a class="btn primary" href="/contact">Plan your event</a><a class="btn secondary" href="/#whatson">See upcoming events</a></div>
+    </div>
+  </section>
+  <footer><div class="wrap">
+    <ul class="social"><li><a href="https://www.facebook.com/Lakehickorypubandmarina">Facebook</a></li><li><a href="https://www.instagram.com/lhickorypubmarina">Instagram</a></li><li><a href="https://maps.app.goo.gl/SErVWjWmZ3aKTHX6A">Google</a></li></ul>
+    <nav class="foot-nav"><a href="/menu">Menu</a><a href="/boats-for-sale">Boats For Sale</a><a href="/join-our-team">Join Our Team</a></nav>
+    <div>Where Lake &amp; Life Meet &middot; 6706 Limbaugh Lane, Hickory, NC 28601 &middot; (828) 855-2916</div>
+  </div></footer>
+</Base>

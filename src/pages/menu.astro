@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+const CURRENT_MENU = 'https://www.lakehickorypubandmarina.com/the-pub-menu';
+const cocktails = [
+  { n: 'Golden Hour', d: "Tito's vodka, pear juice, rosemary syrup, lemon, vanilla" },
+  { n: 'Christmas Kisses', d: 'Skrewball peanut butter whiskey, crème de cacao, Frangelico, Irish cream' },
+  { n: 'Cozy Nights', d: 'Evan Williams bourbon, hot apple cider, cinnamon' },
+];
+const mocktails = [
+  { n: 'Merry and Bright', d: 'Cranberry, rosemary syrup, lime, orange' },
+  { n: 'Gingerbread Kiss', d: 'Apple cider, cinnamon syrup, lemon, vanilla, ginger beer' },
+];
+---
+<Base title="Menu — Lake Hickory Pub & Marina" description="Winter at the Lake drink menu. Cocktails, mocktails, beer, and wine with a lakefront view.">
+  <section id="menu-hero" class="tint photo-hero">
+    <div class="wrap">
+      <p class="script">Winter at the Lake</p>
+      <h1>On the menu.</h1>
+      <p class="lede">Seasonal cocktails and mocktails, beer, and wine. Come by car or by boat.</p>
+    </div>
+  </section>
+  <section id="menu-body">
+    <div class="wrap">
+      <div class="menu-section">
+        <div class="menu-head"><h2>Winter Cocktails</h2><span class="menu-price">$12</span></div>
+        {cocktails.map((x) => (<div class="drink"><span class="drink-name">{x.n}</span><span class="drink-desc">{x.d}</span></div>))}
+      </div>
+      <div class="menu-section">
+        <div class="menu-head"><h2>Winter Mocktails</h2><span class="menu-price">$6</span></div>
+        {mocktails.map((x) => (<div class="drink"><span class="drink-name">{x.n}</span><span class="drink-desc">{x.d}</span></div>))}
+      </div>
+      <div class="menu-section">
+        <div class="menu-head"><h2>Beer</h2></div>
+        <div class="drink"><span class="drink-name">Draft or bottle</span><span class="drink-desc">Ask about our rotating selection.</span></div>
+      </div>
+      <div class="menu-section">
+        <div class="menu-head"><h2>Wine</h2></div>
+        <div class="drink"><span class="drink-name">Red · White · Sparkling</span></div>
+      </div>
+      <p class="e-note">Our full food menu is on its way to the new site. In the meantime, <a class="underline" href={CURRENT_MENU}>view the current menu</a>.</p>
+    </div>
+  </section>
+  <footer><div class="wrap">
+    <ul class="social"><li><a href="https://www.facebook.com/Lakehickorypubandmarina">Facebook</a></li><li><a href="https://www.instagram.com/lhickorypubmarina">Instagram</a></li><li><a href="https://maps.app.goo.gl/SErVWjWmZ3aKTHX6A">Google</a></li></ul>
+    <nav class="foot-nav"><a href="/menu">Menu</a><a href="/boats-for-sale">Boats For Sale</a><a href="/join-our-team">Join Our Team</a></nav>
+    <div>Where Lake &amp; Life Meet &middot; 6706 Limbaugh Lane, Hickory, NC 28601 &middot; (828) 855-2916</div>
+  </div></footer>
+</Base>

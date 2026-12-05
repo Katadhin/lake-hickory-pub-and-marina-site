@@ -1,0 +1,4 @@
+# NOINDEX GATE. Keep while building. Go-public: remove the Disallow line below
+# and the noindex meta tags in src/layouts/Base.astro (README go-public checklist).
+User-agent: *
+Disallow: /

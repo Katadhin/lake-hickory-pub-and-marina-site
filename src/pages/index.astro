@@ -1,0 +1,197 @@
+---
+// ============================================================================
+// Lake Hickory Pub & Marina — home. Events are featured at the top: the NEXT
+// event leads, with the following few on deck, and a full "what's on" list
+// below. All events read from src/data/events.json (first-party, self-updating).
+// Entries flagged { "example": true } render a "Sample" tag so a placeholder
+// can never read as a real event. Replace them with the owner's real schedule.
+// No menu items, prices, or rates are stated: those wait for the owner.
+// ============================================================================
+import Base from '../layouts/Base.astro';
+import events from '../data/events.json';
+
+// --- Self-updating events surface (first-party). Shows dates today or later. ---
+const today = new Date().toISOString().slice(0, 10);
+const upcoming = events
+  .filter((e) => e.status !== 'cancelled' && e.date >= today)
+  .sort((a, b) => a.date.localeCompare(b.date));
+const nextEvent = upcoming[0] ?? null;
+const onDeck = upcoming.slice(1, 4);
+const shown = upcoming.slice(0, 10);
+
+function fmt(d) {
+  return new Date(`${d}T12:00:00`).toLocaleDateString('en-US', {
+    weekday: 'short', month: 'short', day: 'numeric',
+  });
+}
+
+const RENTALS_URL = 'https://fareharbor.com/embeds/book/lakehickorypubandmarina/?full-items=yes';
+const MENU_URL = 'https://www.lakehickorypubandmarina.com/the-pub-menu';
+const MAP_URL = 'https://maps.google.com/maps?q=6706+Limbaugh+Lane%2C+Hickory%2C+NC+28601&z=15&mrt=loc';
+const NEWSLETTER_URL = 'https://lp.constantcontactpages.com/sl/18xVz7L/signup';
+---
+<Base>
+
+  <!-- ============ FEATURED EVENTS: pinned at the very top, leads with the next one. ============ -->
+  <section id="events-top">
+    <div class="wrap">
+      <p class="efeat-kicker">Next on the lake</p>
+      {nextEvent ? (
+        <>
+          <div class="efeat-line">
+            <span class="efeat-when">{fmt(nextEvent.date)}{nextEvent.time ? ` · ${nextEvent.time}` : ''}</span>
+            {nextEvent.example && <span class="sample-tag">Sample</span>}{nextEvent.status === "proposed" && <span class="sample-tag">Planned</span>}
+          </div>
+          <p class="efeat-what">{nextEvent.what}</p>
+          {nextEvent.where && <p class="efeat-where">{nextEvent.where}</p>}
+          {onDeck.length > 0 && (
+            <div class="e-more">
+              <span class="e-more-label">Then</span>
+              {onDeck.map((e) => (
+                <span class="e-chip">{fmt(e.date)} &middot; {e.what}</span>
+              ))}
+              <a class="e-all" href="#whatson">See all &rarr;</a>
+            </div>
+          )}
+        </>
+      ) : (
+        <p class="efeat-what empty">More lake events on the way. Check back soon.</p>
+      )}
+    </div>
+  </section>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="photo-hero">
+    <div class="wrap">
+      <p class="script">Where Lake &amp; Life Meet</p>
+      <h1>Great food. Cold drinks. Lake life.</h1>
+      <p class="lede">
+        A family-owned waterfront pub and marina on Lake Hickory. Eat on the dog-friendly patio,
+        rent a boat, fuel up at the gas dock, or host your crew on the water.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="/menu">View food &amp; drinks</a>
+        <a class="btn secondary" href="https://fareharbor.com/embeds/book/lakehickorypubandmarina/?full-items=yes">Book a rental</a>
+        <a class="btn secondary" href={MAP_URL}>Get directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT'S ON: the full upcoming list (events change often). ============ -->
+  <section id="whatson">
+    <div class="wrap">
+      <p class="kicker">What's on</p>
+      <h2>Upcoming at the pub &amp; marina.</h2>
+      {upcoming.length ? (
+        <ul class="elist">
+          {shown.map((e) => (
+            <li class="erow">
+              <span class="edate">{fmt(e.date)}</span>
+              <span class="ebody">
+                <span class="ewhat">{e.what}{e.example && <span class="sample-tag sm">Sample</span>}{e.status === "proposed" && <span class="sample-tag sm">Planned</span>}</span>
+                {(e.time || e.where) && (
+                  <span class="emeta">{[e.time, e.where].filter(Boolean).join(' · ')}</span>
+                )}
+              </span>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p>Events are posted here as they are scheduled. Check back soon.</p>
+      )}
+      <p class="e-note">
+        These events come from the owner's calendar, including the 2027 working draft. Items marked Planned are proposed and need confirmation before they publish.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ THE PUB ============ -->
+  <section id="pub">
+    <div class="wrap">
+      <p class="kicker">The Pub</p>
+      <h2>Good food, great views, dogs welcome.</h2>
+      <p>
+        Come off the lake, finish a walk, or meet friends for drinks on the dog-friendly patio.
+        Waterfront dining in a relaxed, family-friendly spot where lake and life meet.
+      </p>
+      <div class="actions">
+        <a class="btn secondary" href="/menu">See the menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ON THE WATER ============ -->
+  <section id="water">
+    <div class="wrap">
+      <p class="kicker">On the water</p>
+      <h2>Your lake day starts here.</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Boat &amp; paddle rentals</h3>
+          <p>Grab your crew and get on the lake. Pontoon, kayak, and paddleboard rentals.</p>
+          <a href="/rentals">Reserve a rental &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Gas dock &amp; marina store</h3>
+          <p>Fuel up your boat and stock up on essentials, snacks, and drinks at the lakeside store.</p>
+          <a href="/marina-services">Marina services &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Boats for sale</h3>
+          <p>Looking for a boat of your own? See what is currently listed at the marina.</p>
+          <a href="/boats-for-sale">Boats for sale &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Events &amp; private gatherings</h3>
+          <p>Birthdays, reunions, and celebrations with waterfront views. Host your people on the lake.</p>
+          <a href="/the-pub">Plan an event &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section id="visit">
+    <div class="wrap">
+      <p class="kicker">Visit</p>
+      <h2>Find us on Lake Hickory.</h2>
+      <div class="visit">
+        <div>
+          <h3>Hours</h3>
+          <ul class="hours">
+            <li><span class="day">Mon &ndash; Tue</span> <span class="closed">Closed</span></li>
+            <li><span class="day">Wednesday</span> <span>4pm &ndash; 8pm</span></li>
+            <li><span class="day">Thursday</span> <span>4pm &ndash; 9pm</span></li>
+            <li><span class="day">Fri &ndash; Sat</span> <span>12pm &ndash; 9pm</span></li>
+            <li><span class="day">Sunday</span> <span>12pm &ndash; 8pm</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Location</h3>
+          <p>6706 Limbaugh Lane<br />Hickory, NC 28601</p>
+          <a href={MAP_URL}>View map &rarr;</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="tel:+18288552916">(828) 855-2916</a></p>
+          <a href={NEWSLETTER_URL}>Join the LHPAM Insider &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <ul class="social">
+        <li><a href="https://www.facebook.com/Lakehickorypubandmarina">Facebook</a></li>
+        <li><a href="https://www.instagram.com/lhickorypubmarina">Instagram</a></li>
+        <li><a href="https://maps.app.goo.gl/SErVWjWmZ3aKTHX6A">Google</a></li>
+      </ul>
+      <div>Where Lake &amp; Life Meet &middot; Lake Hickory Pub &amp; Marina &middot; Hickory, NC</div>
+      <p class="fine">
+        Preview build on the LR Prevailing Path platform. Every real claim traces to a source; a human takes
+        the last step. Hours, menu, rates, and listings are unverified until the owner confirms them.
+      </p>
+    </div>
+  </footer>
+</Base>

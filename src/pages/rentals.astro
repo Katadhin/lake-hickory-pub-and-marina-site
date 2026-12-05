@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+// Clean embed URL. [OWNER] swap in the tracked FareHarbor links (u=, ga4t=) for attribution.
+const FH = 'https://fareharbor.com/embeds/book/lakehickorypubandmarina/?full-items=yes';
+const FH_EMBED = 'https://fareharbor.com/embeds/book/lakehickorypubandmarina/?full-items=yes&flow=no&language=en-us';
+---
+<Base title="Rentals & Experiences — Lake Hickory Pub & Marina" description="Book boat and paddle rentals, lake cruises, and experiences on Lake Hickory through FareHarbor.">
+  <section id="rentals-hero" class="tint photo-hero">
+    <div class="wrap">
+      <p class="script">On the Water</p>
+      <h1>Rentals &amp; experiences on Lake Hickory.</h1>
+      <p class="lede">Grab your crew and get on the lake. Live availability and booking below, powered by FareHarbor, the same system the business uses.</p>
+      <div class="actions">
+        <a class="btn primary" href={FH}>Book a rental</a>
+        <a class="btn secondary" href="/#whatson">See upcoming events</a>
+      </div>
+    </div>
+  </section>
+  <section id="experiences">
+    <div class="wrap">
+      <p class="kicker">Book your date</p>
+      <h2>Pick your adventure.</h2>
+      <p class="exp-note">Live items, availability, and rates come straight from FareHarbor. Choose one, pick a date, and reserve.</p>
+      <div class="fh-embed">
+        <iframe title="Book with FareHarbor" src={FH_EMBED} loading="lazy"></iframe>
+      </div>
+      <noscript><p class="exp-note"><a href={FH}>Open booking in a new window.</a></p></noscript>
+    </div>
+  </section>
+  <footer><div class="wrap">
+    <ul class="social"><li><a href="https://www.facebook.com/Lakehickorypubandmarina">Facebook</a></li><li><a href="https://www.instagram.com/lhickorypubmarina">Instagram</a></li><li><a href="https://maps.app.goo.gl/SErVWjWmZ3aKTHX6A">Google</a></li></ul>
+    <nav class="foot-nav"><a href="/menu">Menu</a><a href="/boats-for-sale">Boats For Sale</a><a href="/join-our-team">Join Our Team</a></nav>
+    <div>Where Lake &amp; Life Meet &middot; 6706 Limbaugh Lane, Hickory, NC 28601 &middot; (828) 855-2916</div>
+  </div></footer>
+</Base>
