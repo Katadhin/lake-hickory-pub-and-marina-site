@@ -1,9 +1,21 @@
 ---
-// Text-set wordmark for Lake Hickory Pub & Marina. Swap for a real logo asset if the owner supplies one.
 const { name = "Lake Hickory Pub & Marina" } = Astro.props;
 ---
-<span class="wordmark">{name}</span>
+<span class="brand-lock" aria-label={name}>
+  <svg class="brand-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="5" r="3"></circle>
+    <line x1="12" y1="22" x2="12" y2="8"></line>
+    <path d="M5 12H2a10 10 0 0 0 20 0h-3"></path>
+  </svg>
+  <span class="brand-text">
+    <span class="brand-name">Lake Hickory</span>
+    <span class="brand-sub">Pub &amp; Marina</span>
+  </span>
+</span>
 <style>
-  .wordmark { display:block; font-family: var(--mono); font-size: clamp(.78rem, 2vw, .95rem);
-    letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+  .brand-lock { display:inline-flex; align-items:center; gap:11px; }
+  .brand-anchor { width:28px; height:28px; color: var(--accent); flex:none; }
+  .brand-text { display:flex; flex-direction:column; line-height:1; }
+  .brand-name { font-family: var(--display); font-weight:600; font-size: clamp(1.2rem,2.4vw,1.5rem); color: var(--ink); }
+  .brand-sub { font-family: var(--label); font-size:10px; letter-spacing:.24em; text-transform:uppercase; color: var(--accent); margin-top:4px; }
 </style>
