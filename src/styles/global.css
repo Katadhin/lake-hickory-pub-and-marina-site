@@ -124,6 +124,21 @@ section.tint { background: var(--tint); }
 @media (max-width: 600px) { .efeat-rotor { min-height: 130px; } }
 @media (prefers-reduced-motion: reduce) { .efeat-slide { transition: none; } }
 
+/* Little pontoon boats drifting across the lake-green band */
+.efeat-water { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; color: #f0e5cf; }
+.pontoon { position: absolute; left: 0; will-change: transform; }
+.pontoon .bob { display: block; }
+.pontoon svg { display: block; width: 100%; height: auto; }
+.pontoon.p1 { top: 20%; width: 78px; opacity: .24; animation: ponSail 18s linear infinite; }
+.pontoon.p2 { top: 56%; width: 56px; opacity: .17; animation: ponSail 26s linear infinite; animation-delay: -11s; }
+.pontoon.p3 { top: 40%; width: 46px; opacity: .12; animation: ponSail 34s linear infinite; animation-delay: -22s; }
+.pontoon.p1 .bob { animation: ponBob 3.1s ease-in-out infinite; }
+.pontoon.p2 .bob { animation: ponBob 3.9s ease-in-out infinite; }
+.pontoon.p3 .bob { animation: ponBob 4.6s ease-in-out infinite; }
+@keyframes ponSail { from { transform: translateX(106vw); } to { transform: translateX(-16vw); } }
+@keyframes ponBob { 0%, 100% { transform: translateY(0) rotate(-1.4deg); } 50% { transform: translateY(-3px) rotate(1.4deg); } }
+@media (prefers-reduced-motion: reduce) { .efeat-water { display: none; } }
+
 /* What's on list */
 .elist { list-style: none; margin: 24px 0 0; padding: 0; max-width: 44rem; }
 .erow { display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
