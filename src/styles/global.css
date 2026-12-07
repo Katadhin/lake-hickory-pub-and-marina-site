@@ -137,6 +137,23 @@ section.tint { background: var(--tint); }
 .pontoon.p3 .bob { animation: ponBob 4.6s ease-in-out infinite; }
 @keyframes ponSail { from { transform: translateX(106vw); } to { transform: translateX(-16vw); } }
 @keyframes ponBob { 0%, 100% { transform: translateY(0) rotate(-1.4deg); } 50% { transform: translateY(-3px) rotate(1.4deg); } }
+/* Ducks paddling + an occasional jumping fish */
+.duck { position: absolute; left: 0; will-change: transform; }
+.duck svg, .fish svg { display: block; width: 100%; height: auto; }
+.duck .bob { display: block; }
+.duck.d1 { top: 66%; width: 34px; opacity: .22; animation: ponSail 23s linear infinite; animation-delay: -6s; }
+.duck.d2 { top: 74%; width: 26px; opacity: .16; animation: ponSail 31s linear infinite; animation-delay: -18s; }
+.duck.d1 .bob { animation: ponBob 2.6s ease-in-out infinite; }
+.duck.d2 .bob { animation: ponBob 3.3s ease-in-out infinite; }
+.fish { position: absolute; left: 60%; top: 70%; width: 30px; opacity: .2; will-change: transform; animation: fishJump 7s ease-in-out infinite; animation-delay: -5s; }
+.fish.f1 { left: 46%; }
+@keyframes fishJump {
+  0%, 68% { transform: translateY(62px) rotate(-22deg); }
+  77% { transform: translateY(-46px) rotate(8deg); }
+  85% { transform: translateY(-54px) rotate(42deg); }
+  93% { transform: translateY(-6px) rotate(82deg); }
+  100% { transform: translateY(62px) rotate(112deg); }
+}
 @media (prefers-reduced-motion: reduce) { .efeat-water { display: none; } }
 
 /* What's on list */
@@ -191,6 +208,16 @@ footer { border-top: 4px solid var(--teal-deep); background: var(--ink); color: 
 footer .wrap { padding-block: 32px 48px; font-size: 14px; }
 footer a { color: #9fe0e8; }
 footer .social { display: flex; gap: 18px; margin: 0 0 14px; padding: 0; list-style: none; flex-wrap: wrap; }
+
+/* Social links as little pontoon-boat buttons */
+.boat-dock { display: flex; gap: 20px; flex-wrap: wrap; margin: 2px 0 20px; }
+.boat-btn { position: relative; display: inline-flex; align-items: center; gap: 9px; padding: 10px 16px 12px; background: #f3ead4; color: #1e3a2d; text-decoration: none; font-family: var(--label); font-size: 13px; font-weight: 700; letter-spacing: .02em; border-radius: 13px 13px 7px 7px; box-shadow: 0 3px 8px rgba(0,0,0,.28); transition: transform .32s cubic-bezier(.2,.75,.2,1), box-shadow .32s ease; }
+.boat-btn::before { content: ""; position: absolute; top: -7px; left: 16px; right: 16px; height: 6px; background: var(--mark); border-radius: 5px 5px 0 0; }
+.boat-btn::after { content: ""; position: absolute; left: 7px; right: 7px; bottom: -6px; height: 7px; background: var(--accent); border-radius: 999px; box-shadow: 0 2px 3px rgba(0,0,0,.35); }
+.boat-btn:hover { transform: translateY(-5px) rotate(-.6deg); box-shadow: 0 10px 18px rgba(0,0,0,.32); }
+.boat-ico { display: inline-flex; width: 18px; height: 18px; color: var(--accent); }
+.boat-ico svg { width: 100%; height: 100%; }
+.boat-label { line-height: 1; }
 footer .social a { font-weight: 600; }
 footer .fine { font-size: 12px; color: #8ea3a6; margin-top: 14px; }
 
