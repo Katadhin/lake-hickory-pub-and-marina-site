@@ -1,0 +1,2052 @@
+[
+  {
+    "date": "2027-01-01",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-07",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-08",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-13",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-14",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-15",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-15",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-16",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-16",
+    "time": "6:00 PM",
+    "what": "Halfway to Summer Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-01-20",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-23",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-26",
+    "time": "6:00 PM",
+    "what": "Wings & Waves Special Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-01-28",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-30",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-03",
+    "time": "6:00 PM",
+    "what": "Winter Wine & Cheese Pairing",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-02-04",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-05",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-05",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-06",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-10",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-11",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-12",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-13",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-14",
+    "time": "5:00 PM",
+    "what": "Friends Super Bowl Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-02-17",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-02-18",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-19",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-19",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-20",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-25",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-02-27",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-04",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-05",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-05",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-06",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-06",
+    "time": "6:00 PM",
+    "what": "Three-Year Anniversary Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-03-10",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-11",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-12",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-13",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-17",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-19",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-19",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-20",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-20",
+    "time": "6:00 PM",
+    "what": "St. Patrick's Day Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-03-25",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-03-27",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-02",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-02",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-03",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-03",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-09",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-09",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-10",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-16",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-16",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-17",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-17",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-23",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-24",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-01",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-01",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-01",
+    "time": "6:00 PM",
+    "what": "Kentucky Derby Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-05-02",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-04",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-05",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-06",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-08",
+    "time": "9:30 AM",
+    "what": "Kayak Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-09",
+    "time": "2:00 PM",
+    "what": "Mother's Day at the Lake with Live Music",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-05-12",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-13",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-14",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-15",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-15",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-16",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-18",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-19",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-20",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-22",
+    "time": "9:30 AM",
+    "what": "Paddleboard Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-26",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-27",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-28",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-01",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-02",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-03",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-05",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-05",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-06",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-09",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-10",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-11",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-12",
+    "time": "9:30 AM",
+    "what": "Kayak Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-15",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-16",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-17",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-19",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-19",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-20",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-20",
+    "time": "2:00 PM",
+    "what": "Father's Day at the Lake with Live Music",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-06-23",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-24",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-25",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-26",
+    "time": "9:30 AM",
+    "what": "Paddleboard Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-30",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-01",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-03",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-03",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-04",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-06",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-07",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-08",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-09",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-10",
+    "time": "9:30 AM",
+    "what": "Kayak Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-14",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-15",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-17",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-17",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-18",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-20",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-21",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-22",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-23",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-24",
+    "time": "9:30 AM",
+    "what": "Paddleboard Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-28",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-29",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-01",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-03",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-04",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-05",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-07",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-07",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-11",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-12",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-13",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-14",
+    "time": "9:30 AM",
+    "what": "Kayak Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-15",
+    "time": "2:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-17",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-18",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-19",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-21",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-21",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-25",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-26",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-27",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-28",
+    "time": "9:30 AM",
+    "what": "Paddleboard Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-02",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-03",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-03",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-04",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-04",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-04",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-05",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-09-08",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-09",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-10",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-10",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-11",
+    "time": "9:30 AM",
+    "what": "Kayak Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-11",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-12",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-09-15",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-09-16",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-17",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-17",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-18",
+    "time": "9:30 AM",
+    "what": "Paddleboard Yoga",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-18",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-18",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-19",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-09-23",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-24",
+    "time": "6:00 PM",
+    "what": "Lake Hickory Boat Cruise",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-25",
+    "time": "9:30 AM",
+    "what": "Paddleboard Adventure",
+    "where": "The Lake",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-25",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-09-26",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-09-30",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-01",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-01",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-02",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-03",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-10-07",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-08",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-09",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-10",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-10-13",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-14",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-15",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-15",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-16",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-17",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-10-20",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-10-21",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-23",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-24",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-10-28",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-30",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-10-31",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-11-04",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-05",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-05",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-06",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-07",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-11-10",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-11",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-12",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-13",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-14",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-11-17",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-11-17",
+    "time": "Time TBD",
+    "what": "Santa's Lake House Grand Opening",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true,
+    "confirm": "time"
+  },
+  {
+    "date": "2027-11-18",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-19",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-19",
+    "time": "3:00 PM",
+    "what": "Hickory Christmas Parade",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-11-19",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-20",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-21",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-11-26",
+    "time": "6:00 PM",
+    "what": "Black Friday Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-11-27",
+    "time": "1:00 PM",
+    "what": "Pontoon Cruises with Santa",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-11-27",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-11-28",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-12-02",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-03",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-03",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-04",
+    "time": "10:00 AM",
+    "what": "Granite Falls & Hudson Christmas Parades",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-12-04",
+    "time": "5:00 PM",
+    "what": "Ugly Sweater Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-12-04",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-05",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-12-08",
+    "time": "6:00 PM",
+    "what": "Bourbon Tasting",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-09",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-10",
+    "time": "4:00 PM",
+    "what": "Bunco Night",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-11",
+    "time": "5:00 PM",
+    "what": "Lighted Christmas Boat Parade",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "special": true
+  },
+  {
+    "date": "2027-12-11",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-12",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-12-15",
+    "time": "Time TBD",
+    "what": "Mixology Class",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "time"
+  },
+  {
+    "date": "2027-12-16",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-17",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-17",
+    "time": "6:30 PM",
+    "what": "Plant Bingo with Sprout & Bloom",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-18",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-19",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-12-23",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-25",
+    "time": "6:00 PM",
+    "what": "Live Music at the Marina",
+    "where": "The Marina",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-12-26",
+    "time": "1:00 PM",
+    "what": "NFL Viewing Party",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)",
+    "confirm": "NFL schedule"
+  },
+  {
+    "date": "2027-12-30",
+    "time": "6:00 PM",
+    "what": "Free Music Bingo",
+    "where": "The Pub",
+    "status": "proposed",
+    "source": "2027 working draft (2026-11-30)"
+  }
+]
