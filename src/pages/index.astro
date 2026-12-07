@@ -18,6 +18,20 @@ const upcoming = events
 const nextEvent = upcoming[0] ?? null;
 const onDeck = upcoming.slice(1, 4);
 const shown = upcoming.slice(0, 10);
+const featured = upcoming.slice(0, 5);
+const ICON_MUSIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.3"/><circle cx="17" cy="16" r="2.3"/><path d="M8.3 18V6l11-2v10"/></svg>';
+const ICON_FOOTBALL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c3-6 13-6 16 0-3 6-13 6-16 0Z"/><path d="M10 12h4M12 10.5v3"/></svg>';
+const ICON_GLASS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14l-7 8z"/><path d="M12 13v5M8.5 21h7"/></svg>';
+const ICON_BOAT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15h16l-2 4H6z"/><path d="M12 4v7M12 4l5 3-5 2"/></svg>';
+const ICON_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l2.1 5.1L20 10l-4.4 3.3L17 19l-5-3.1L7 19l1.4-5.7L4 10l5.9-.9z"/></svg>';
+function icoFor(what) {
+  const t = (what || '').toLowerCase();
+  if (/nfl|football|super ?bowl|game ?day|viewing/.test(t)) return ICON_FOOTBALL;
+  if (/music|bingo|band|dj|karaoke|live/.test(t)) return ICON_MUSIC;
+  if (/bourbon|wine|mixolog|tasting|cocktail|mimosa|beer|wings/.test(t)) return ICON_GLASS;
+  if (/cruise|boat|kayak|paddle|yoga|santa|pontoon/.test(t)) return ICON_BOAT;
+  return ICON_STAR;
+}
 
 function fmt(d) {
   return new Date(`${d}T12:00:00`).toLocaleDateString('en-US', {
@@ -36,38 +50,67 @@ const NEWSLETTER_URL = 'https://lp.constantcontactpages.com/sl/18xVz7L/signup';
   <section id="events-top">
     <div class="wrap">
       <p class="efeat-kicker">Next on the lake</p>
-      {nextEvent ? (
+      {featured.length ? (
         <>
-          <div class="efeat-line">
-            <span class="efeat-when">{fmt(nextEvent.date)}{nextEvent.time ? ` · ${nextEvent.time}` : ''}</span>
-            {nextEvent.example && <span class="sample-tag">Sample</span>}{nextEvent.status === "proposed" && <span class="sample-tag">Planned</span>}
+          <div class="efeat-rotor" data-rotor>
+            {featured.map((e, i) => (
+              <article class={`efeat-slide ${i === 0 ? 'is-active' : ''}`} data-slide={i}>
+                <div class="efeat-line">
+                  <span class="efeat-ico"><Fragment set:html={icoFor(e.what)} /></span>
+                  <span class="efeat-when">{fmt(e.date)}{e.time ? ` · ${e.time}` : ''}</span>
+                  {e.example && <span class="sample-tag">Sample</span>}
+                  {e.status === "proposed" && <span class="sample-tag">Planned</span>}
+                </div>
+                <p class="efeat-what">{e.what}</p>
+                {e.where && <p class="efeat-where">{e.where}</p>}
+              </article>
+            ))}
           </div>
-          <p class="efeat-what">{nextEvent.what}</p>
-          {nextEvent.where && <p class="efeat-where">{nextEvent.where}</p>}
-          {onDeck.length > 0 && (
-            <div class="e-more">
-              <span class="e-more-label">Then</span>
-              {onDeck.map((e) => (
-                <span class="e-chip">{fmt(e.date)} &middot; {e.what}</span>
+          <div class="efeat-foot">
+            <div class="efeat-dots" data-dots>
+              {featured.map((e, i) => (
+                <button class={`efeat-dot ${i === 0 ? 'is-active' : ''}`} data-dot={i} aria-label={`Show event ${i + 1}`}></button>
               ))}
-              <a class="e-all" href="#whatson">See all &rarr;</a>
             </div>
-          )}
+            <a class="e-all" href="#whatson">See all events &rarr;</a>
+          </div>
         </>
       ) : (
         <p class="efeat-what empty">More lake events on the way. Check back soon.</p>
       )}
     </div>
   </section>
+  <script is:inline>
+    (function () {
+      var rotor = document.querySelector('[data-rotor]');
+      if (!rotor) return;
+      var slides = [].slice.call(rotor.querySelectorAll('.efeat-slide'));
+      var dots = [].slice.call(document.querySelectorAll('[data-dots] .efeat-dot'));
+      if (slides.length < 2) return;
+      var i = 0, timer = null;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function show(n) {
+        slides[i].classList.remove('is-active'); if (dots[i]) dots[i].classList.remove('is-active');
+        i = (n + slides.length) % slides.length;
+        slides[i].classList.add('is-active'); if (dots[i]) dots[i].classList.add('is-active');
+      }
+      function start() { if (reduce) return; stop(); timer = setInterval(function () { show(i + 1); }, 4500); }
+      function stop() { if (timer) { clearInterval(timer); timer = null; } }
+      dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.getAttribute('data-dot')); start(); }); });
+      rotor.addEventListener('mouseenter', stop);
+      rotor.addEventListener('mouseleave', start);
+      start();
+    })();
+  </script>
 
   <!-- ============ HERO ============ -->
   <section id="hero" class="photo-hero">
     <div class="wrap">
       <p class="script">Where Lake &amp; Life Meet</p>
-      <h1>Great food. Cold drinks. Lake life.</h1>
+      <h1>Tie up. Pull up a chair.</h1>
       <p class="lede">
-        A family-owned waterfront pub and marina on Lake Hickory. Eat on the dog-friendly patio,
-        rent a boat, fuel up at the gas dock, or host your crew on the water.
+        Family-owned on Lake Hickory. Come off the water onto the dog-friendly patio, settle in
+        with good food and a cold drink, rent a boat, or gather your crew by the lake.
       </p>
       <div class="actions">
         <a class="btn primary" href="/menu">View food &amp; drinks</a>
