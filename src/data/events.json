@@ -1,17 +1,123 @@
 [
   {
+    "date": "2026-12-03",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-04",
+    "time": "3:00 PM",
+    "what": "Marina Mahjong",
+    "where": "The Marina",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-05",
+    "time": "5:00 PM",
+    "what": "Ugly Sweater Party",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2026-12-05",
     "time": "6:00 PM",
-    "what": "Music at the Marina",
+    "what": "Music at the Marina - Dani Kerr",
     "where": "The Marina",
-    "status": "confirmed"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2026-12-06",
     "time": "1:00 PM",
     "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "confirmed"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-10",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "6:00 PM",
+    "what": "Music at the Marina",
+    "where": "The Marina",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-19",
+    "time": "6:00 PM",
+    "what": "Music at the Marina",
+    "where": "The Marina",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "6:00 PM",
+    "what": "Music at the Marina",
+    "where": "The Marina",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-01",
@@ -32,18 +138,26 @@
   {
     "date": "2027-01-02",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-07",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-08",
@@ -56,10 +170,18 @@
   {
     "date": "2027-01-09",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Phillip Page",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-01-10",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-13",
@@ -72,10 +194,10 @@
   {
     "date": "2027-01-14",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-15",
@@ -96,10 +218,10 @@
   {
     "date": "2027-01-16",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Cody Cox",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-16",
@@ -109,6 +231,14 @@
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)",
     "special": true
+  },
+  {
+    "date": "2027-01-17",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-20",
@@ -122,18 +252,26 @@
   {
     "date": "2027-01-21",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-23",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Matt Walsh",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-01-24",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-26",
@@ -147,18 +285,26 @@
   {
     "date": "2027-01-28",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-30",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Zeb Spencer",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-01-31",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-03",
@@ -172,10 +318,10 @@
   {
     "date": "2027-02-04",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-05",
@@ -196,10 +342,18 @@
   {
     "date": "2027-02-06",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Adam Rose",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-02-07",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-10",
@@ -212,10 +366,10 @@
   {
     "date": "2027-02-11",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-12",
@@ -228,10 +382,18 @@
   {
     "date": "2027-02-13",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-02-14",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-14",
@@ -254,10 +416,10 @@
   {
     "date": "2027-02-18",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-19",
@@ -278,34 +440,50 @@
   {
     "date": "2027-02-20",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Grayson Drum",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-02-21",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-25",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-02-27",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Luke Kiser",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-02-28",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-04",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-05",
@@ -326,10 +504,10 @@
   {
     "date": "2027-03-06",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Phillip Page",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-06",
@@ -339,6 +517,14 @@
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)",
     "special": true
+  },
+  {
+    "date": "2027-03-07",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-10",
@@ -351,10 +537,10 @@
   {
     "date": "2027-03-11",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-12",
@@ -367,10 +553,18 @@
   {
     "date": "2027-03-13",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Zeb Spencer",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-03-14",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-17",
@@ -384,10 +578,10 @@
   {
     "date": "2027-03-18",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-19",
@@ -408,10 +602,10 @@
   {
     "date": "2027-03-20",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Grayson Drum",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-20",
@@ -423,28 +617,44 @@
     "special": true
   },
   {
+    "date": "2027-03-21",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-03-25",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-03-27",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina - Cody Cox",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-03-28",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-01",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-02",
@@ -465,10 +675,10 @@
   {
     "date": "2027-04-03",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-03",
@@ -479,12 +689,20 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-04-04",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-04-08",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-09",
@@ -505,10 +723,18 @@
   {
     "date": "2027-04-10",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-04-11",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-14",
@@ -521,10 +747,10 @@
   {
     "date": "2027-04-15",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-16",
@@ -545,10 +771,10 @@
   {
     "date": "2027-04-17",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-17",
@@ -557,6 +783,14 @@
     "where": "The Marina",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-04-18",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-21",
@@ -570,10 +804,10 @@
   {
     "date": "2027-04-22",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-23",
@@ -586,18 +820,26 @@
   {
     "date": "2027-04-24",
     "time": "6:00 PM",
-    "what": "Live Music at the Marina",
+    "what": "Music at the Marina",
     "where": "The Marina",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-04-25",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-04-29",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-05-01",
@@ -606,6 +848,14 @@
     "where": "The Lake",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-01",
+    "time": "6:00 PM",
+    "what": "Music at the Marina",
+    "where": "The Marina",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-05-01",
@@ -623,6 +873,14 @@
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)",
     "special": true
+  },
+  {
+    "date": "2027-05-02",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-05-02",
@@ -651,6 +909,14 @@
   {
     "date": "2027-05-06",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-05-06",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
@@ -663,6 +929,14 @@
     "where": "The Lake",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-09",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-05-09",
@@ -680,6 +954,14 @@
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-13",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-05-13",
@@ -715,6 +997,14 @@
   },
   {
     "date": "2027-05-16",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-05-16",
     "time": "2:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
@@ -740,6 +1030,14 @@
   {
     "date": "2027-05-20",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-05-20",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
@@ -754,12 +1052,28 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-05-23",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-05-26",
     "time": "6:00 PM",
     "what": "Free Music Bingo",
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-05-27",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-05-27",
@@ -778,6 +1092,14 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-05-30",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-06-01",
     "time": "6:30 PM",
     "what": "Plant Bingo with Sprout & Bloom",
@@ -792,6 +1114,14 @@
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-03",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-06-03",
@@ -819,6 +1149,14 @@
   },
   {
     "date": "2027-06-06",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-06-06",
     "time": "2:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
@@ -832,6 +1170,14 @@
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-10",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-06-10",
@@ -858,6 +1204,14 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-06-13",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-06-15",
     "time": "6:30 PM",
     "what": "Plant Bingo with Sprout & Bloom",
@@ -872,6 +1226,14 @@
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-17",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-06-17",
@@ -896,6 +1258,14 @@
     "where": "The Marina",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-06-20",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-06-20",
@@ -925,6 +1295,14 @@
   {
     "date": "2027-06-24",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-06-24",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
@@ -947,12 +1325,28 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-06-27",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-06-30",
     "time": "6:00 PM",
     "what": "Free Music Bingo",
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-01",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-07-01",
@@ -977,6 +1371,14 @@
     "where": "The Marina",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-04",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-07-04",
@@ -1005,6 +1407,14 @@
   {
     "date": "2027-07-08",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-07-08",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
@@ -1027,12 +1437,28 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-07-11",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-07-14",
     "time": "6:00 PM",
     "what": "Free Music Bingo",
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-15",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-07-15",
@@ -1057,6 +1483,14 @@
     "where": "The Marina",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-07-18",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-07-18",
@@ -1085,6 +1519,14 @@
   {
     "date": "2027-07-22",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-07-22",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
@@ -1107,6 +1549,14 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-07-25",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-07-28",
     "time": "6:00 PM",
     "what": "Free Music Bingo",
@@ -1117,10 +1567,26 @@
   {
     "date": "2027-07-29",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-07-29",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-01",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-08-01",
@@ -1149,6 +1615,14 @@
   {
     "date": "2027-08-05",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-08-05",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
@@ -1171,12 +1645,28 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-08-08",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-08-11",
     "time": "6:00 PM",
     "what": "Free Music Bingo",
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-12",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-08-12",
@@ -1201,6 +1691,14 @@
     "where": "The Lake",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-15",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-08-15",
@@ -1229,6 +1727,14 @@
   {
     "date": "2027-08-19",
     "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-08-19",
+    "time": "6:00 PM",
     "what": "Live Music at the Marina",
     "where": "The Marina",
     "status": "proposed",
@@ -1251,12 +1757,28 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-08-22",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-08-25",
     "time": "6:00 PM",
     "what": "Free Music Bingo",
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-08-26",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-08-26",
@@ -1283,12 +1805,20 @@
     "source": "2027 working draft (2026-11-30)"
   },
   {
+    "date": "2027-08-29",
+    "time": "1:00 PM",
+    "what": "NFL Football Sunday",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-09-02",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-03",
@@ -1333,11 +1863,10 @@
   {
     "date": "2027-09-05",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-08",
@@ -1350,10 +1879,10 @@
   {
     "date": "2027-09-09",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-10",
@@ -1390,11 +1919,10 @@
   {
     "date": "2027-09-12",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-15",
@@ -1408,10 +1936,10 @@
   {
     "date": "2027-09-16",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-17",
@@ -1456,19 +1984,18 @@
   {
     "date": "2027-09-19",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-23",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-24",
@@ -1497,19 +2024,18 @@
   {
     "date": "2027-09-26",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-09-30",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-01",
@@ -1538,19 +2064,18 @@
   {
     "date": "2027-10-03",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-07",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-08",
@@ -1571,11 +2096,10 @@
   {
     "date": "2027-10-10",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-13",
@@ -1588,10 +2112,10 @@
   {
     "date": "2027-10-14",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-15",
@@ -1620,11 +2144,10 @@
   {
     "date": "2027-10-17",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-20",
@@ -1638,10 +2161,10 @@
   {
     "date": "2027-10-21",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-23",
@@ -1654,19 +2177,18 @@
   {
     "date": "2027-10-24",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-28",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-10-30",
@@ -1679,19 +2201,18 @@
   {
     "date": "2027-10-31",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-11-04",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-11-05",
@@ -1720,11 +2241,10 @@
   {
     "date": "2027-11-07",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-11-10",
@@ -1737,10 +2257,10 @@
   {
     "date": "2027-11-11",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-11-12",
@@ -1761,11 +2281,10 @@
   {
     "date": "2027-11-14",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-11-17",
@@ -1789,10 +2308,10 @@
   {
     "date": "2027-11-18",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-11-19",
@@ -1830,11 +2349,18 @@
   {
     "date": "2027-11-21",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-11-25",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-11-26",
@@ -1865,19 +2391,18 @@
   {
     "date": "2027-11-28",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-02",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-03",
@@ -1924,11 +2449,10 @@
   {
     "date": "2027-12-05",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-08",
@@ -1941,10 +2465,10 @@
   {
     "date": "2027-12-09",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-10",
@@ -1974,11 +2498,10 @@
   {
     "date": "2027-12-12",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-15",
@@ -1992,10 +2515,10 @@
   {
     "date": "2027-12-16",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-17",
@@ -2024,19 +2547,18 @@
   {
     "date": "2027-12-19",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-23",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-25",
@@ -2049,18 +2571,17 @@
   {
     "date": "2027-12-26",
     "time": "1:00 PM",
-    "what": "NFL Viewing Party",
+    "what": "NFL Football Sunday",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)",
-    "confirm": "NFL schedule"
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-12-30",
     "time": "6:00 PM",
-    "what": "Free Music Bingo",
+    "what": "Music Bingo",
     "where": "The Pub",
-    "status": "proposed",
-    "source": "2027 working draft (2026-11-30)"
+    "status": "confirmed",
+    "source": "calendar"
   }
 ]
