@@ -638,5 +638,13 @@
     "where": "The Pub",
     "status": "confirmed",
     "source": "calendar"
+  },
+  {
+    "date": "2028-01-27",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   }
 ]
