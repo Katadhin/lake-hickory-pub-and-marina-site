@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-31",
+    "time": "6:00 PM",
+    "what": "Live music Laurel Ridge rebellion",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-01-01",
     "time": "3:00 PM",
     "what": "Marina Mahjong",
@@ -14,6 +22,14 @@
     "where": "The Pub",
     "status": "proposed",
     "source": "2027 working draft (2026-11-30)"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "3:00 PM",
+    "what": "New Years Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
   },
   {
     "date": "2027-01-02",

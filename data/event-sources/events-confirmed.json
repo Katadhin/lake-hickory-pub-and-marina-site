@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-31",
+    "time": "6:00 PM",
+    "what": "Live music Laurel Ridge rebellion",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "3:00 PM",
+    "what": "New Years Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
     "date": "2027-01-02",
     "time": "6:00 PM",
     "what": "Music at the Marina",
