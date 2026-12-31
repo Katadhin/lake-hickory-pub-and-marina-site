@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "time": "6:00 PM",
-    "what": "Live music Laurel Ridge rebellion",
+    "what": "Live music Rural Ridge Rebellion",
     "where": "The Pub",
     "status": "confirmed",
     "source": "calendar"
@@ -18,7 +18,7 @@
   {
     "date": "2027-01-02",
     "time": "6:00 PM",
-    "what": "Music at the Marina",
+    "what": "Music at the Marina -TJ Oliver",
     "where": "The Marina",
     "status": "confirmed",
     "source": "calendar"
@@ -633,6 +633,14 @@
   },
   {
     "date": "2028-01-27",
+    "time": "6:00 PM",
+    "what": "Music Bingo",
+    "where": "The Pub",
+    "status": "confirmed",
+    "source": "calendar"
+  },
+  {
+    "date": "2028-02-03",
     "time": "6:00 PM",
     "what": "Music Bingo",
     "where": "The Pub",
